@@ -1,4 +1,6 @@
 import AnimateInView from '../components/AnimateInView';
+import carlos from "../assets/carlos2.png";
+
 import './AcercaDe.css';
 
 function AcercaDe() {
@@ -9,7 +11,7 @@ function AcercaDe() {
           <AnimateInView animation="anim-left">
             <div className="about-image">
               <img
-                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=600&fit=crop"
+                src={carlos}
                 alt="Dr. Carlos"
               />
             </div>

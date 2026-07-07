@@ -1,5 +1,6 @@
 import ServiceCard from '../components/ServiceCard';
 import AnimateInView from '../components/AnimateInView';
+import carlos from "../assets/carlos.jpg";
 import './Inicio.css';
 
 const LOREM_SHORT = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.';
@@ -29,7 +30,7 @@ function Inicio() {
             <div className="hero-image-col">
               <div className="hero-image">
                 <img
-                  src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&h=700&fit=crop"
+                  src={carlos}
                   alt="Consultorio médico"
                 />
               </div>
