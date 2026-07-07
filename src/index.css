@@ -1,0 +1,130 @@
+:root {
+  --primary: #0d6c73;
+  --primary-light: #40916c;
+  --primary-dark: #0d6c73;
+  --primary-bg: #e8f5e9;
+  --secondary-dark: #257b81;
+  --secondary-bg: #014d5c;
+  --sky-bg: #d3f1f2;
+  --text: #3a3a3a;
+  --text-light: #6b7280;
+  --text-dark: #111827;
+  --bg: #ffffff;
+  --bg-light: #f8f9fa;
+  --bg-bg: #0f5966;
+  --border: #e0e0e0;
+  --white: #ffffff;
+  --shadow: 0 8px 35px rgba(0, 0, 0, 0.15);
+  --radius: 18px;
+  --radius-sm: 8px;
+
+  --sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --heading: 'DM Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading);
+  color: var(--text-dark);
+  line-height: 1.2;
+}
+
+p {
+  color: var(--text);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== ANIMACIONES DE ENTRADA ===== */
+/* Se animan solo cuando tienen la clase is-visible */
+.anim-left.is-visible {
+  animation: slideFromLeft 0.6s ease-out forwards;
+}
+
+.anim-right.is-visible {
+  animation: slideFromRight 0.6s ease-out forwards;
+}
+
+.anim-up.is-visible {
+  animation: slideFromUp 0.6s ease-out forwards;
+}
+
+.anim-up-slow.is-visible {
+  animation: slideFromUp 0.8s ease-out forwards;
+}
+
+@keyframes slideFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideFromUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+}
