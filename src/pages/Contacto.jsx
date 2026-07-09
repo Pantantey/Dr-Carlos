@@ -1,5 +1,6 @@
-import AnimateInView from '../components/AnimateInView';
-import './Contacto.css';
+import AnimateInView from "../components/AnimateInView";
+import carlos from "../assets/carlos4.jpeg";
+import "./Contacto.css";
 
 function Contacto() {
   return (
@@ -11,11 +12,13 @@ function Contacto() {
             <div className="contact-info">
               <AnimateInView animation="anim-left">
                 <div className="contact-info-inner">
-                  <h2 className="contact-info-title">Informacion de contacto</h2>
+                  <h2 className="contact-info-title">
+                    Informacion de contacto
+                  </h2>
                   <p className="contact-info-description">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-                    eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
-                    enim ad minim veniam.
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua. Ut enim ad minim veniam.
                   </p>
 
                   <div className="contact-details">
@@ -65,50 +68,16 @@ function Contacto() {
             <div className="contact-form-wrapper">
               <AnimateInView animation="anim-right">
                 <div className="contact-form-inner">
-                  <h2 className="form-title">Título</h2>
-                  <p className="form-description">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
-                    eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-                  <form className="contact-form" onSubmit={(e) => e.preventDefault()}>
-                    <div className="form-row">
-                      <div className="form-group">
-                        <label htmlFor="nombre">Nombre</label>
-                        <input
-                          type="text"
-                          id="nombre"
-                          placeholder="Tu nombre"
-                        />
-                      </div>
-                      <div className="form-group">
-                        <label htmlFor="apellido">Apellido</label>
-                        <input
-                          type="text"
-                          id="apellido"
-                          placeholder="Tu apellido"
-                        />
-                      </div>
-                    </div>
-                    <div className="form-group">
-                      <label htmlFor="email">Dirección de correo</label>
-                      <input
-                        type="email"
-                        id="email"
-                        placeholder="tu@correo.com"
-                      />
-                    </div>
-                    <div className="form-group">
-                      <label htmlFor="mensaje">Mensaje a enviar</label>
-                      <textarea
-                        id="mensaje"
-                        rows="5"
-                        placeholder="Escribe tu mensaje aquí..."
-                      ></textarea>
-                    </div>
-                    <button type="submit" className="submit-btn">
-                      Enviar mensaje
-                    </button>
-                  </form>
+                  <div className="image-size">
+                    <img src={carlos} alt="Consultorio médico" />
+                    <p className="form-description">
+                      Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Sed do eiusmod tempor incididunt ut labore et dolore magna
+                      aliqua.Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                      Sed do eiusmod tempor incididunt ut labore et dolore magna
+                      aliqua.
+                    </p>
+                  </div>
                 </div>
               </AnimateInView>
             </div>

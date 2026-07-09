@@ -209,6 +209,11 @@
   font-size: 1.2rem;
 }
 
+.image-size{
+  max-width: 400px;
+  border-radius: 4rem;
+}
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1024px) {
   .hero-section {

@@ -69,7 +69,7 @@
 
 /* Hours card inside green */
 .hours-card {
-  background: rgba(255, 255, 255, 0.12);
+  background: var(--secondary-dark);
   border-radius: var(--radius);
   padding: 24px;
 }
@@ -77,7 +77,7 @@
 .hours-title {
   font-size: 1.2rem;
   font-weight: 600;
-  color: var(--white);
+  color: var(--text-dark);
   margin-bottom: 16px;
 }
 
@@ -96,25 +96,39 @@
 
 .hours-days span {
   font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.9);
+  color: var(--text-dark);
   font-weight: 500;
 }
 
 .hours-times span {
   font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.75);
+  color: var(--text-dark);
   text-align: right;
 }
 
 /* ===== RIGHT COLUMN (WHITE) ===== */
 .contact-form-wrapper {
   background: var(--white);
-  padding: 40px;
-  overflow: hidden;
 }
 
 .contact-form-inner {
+  display: grid;
+  justify-content: center;
   width: 100%;
+}
+
+.image-size {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 550px;
+}
+
+.image-size img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .form-title {
@@ -210,16 +224,18 @@
 
   .contact-info {
     padding: 30px 24px;
-  }
-
-  .contact-form-wrapper {
-    padding: 30px;
+    overflow: visible;
   }
 
   .contact-box {
     grid-template-columns: 1fr;
     border-radius: var(--radius);
   }
+
+  .image-size {
+    max-width: 500px;
+  }
+
 
   .form-row {
     grid-template-columns: 1fr;
@@ -234,10 +250,12 @@
 @media (max-width: 640px) {
   .contact-info {
     padding: 24px 20px;
+    overflow: visible;
   }
 
-  .contact-form-wrapper {
-    padding: 24px;
+  .image-size {
+    margin-top: 0;
+    max-width: 520px;
   }
 
   .contact-info-title {
@@ -246,5 +264,9 @@
 
   .form-title {
     font-size: 1.3rem;
+  }
+
+  .form-description {
+    padding: 0 16px;
   }
 }

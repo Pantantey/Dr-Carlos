@@ -1,5 +1,5 @@
 import AnimateInView from '../components/AnimateInView';
-import carlos from "../assets/carlos2.png";
+import carlos from "../assets/carlos3.jpeg";
 
 import './AcercaDe.css';
 

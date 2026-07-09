@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Inicio from './pages/Inicio';
@@ -9,6 +9,10 @@ import './App.css';
 
 function App() {
   const [activeTab, setActiveTab] = useState('inicio');
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [activeTab]);
 
   const renderPage = () => {
     switch (activeTab) {

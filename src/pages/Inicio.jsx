@@ -1,6 +1,7 @@
 import ServiceCard from '../components/ServiceCard';
 import AnimateInView from '../components/AnimateInView';
-import carlos from "../assets/carlos.jpg";
+import carlos1 from "../assets/carlos1.jpeg";
+import carlos2 from "../assets/carlos2.jpeg";
 import './Inicio.css';
 
 const LOREM_SHORT = 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.';
@@ -13,13 +14,6 @@ const services = [
   { title: 'Título 4', description: LOREM_SHORT },
 ];
 
-const urgentPoints = [
-  'Lorem ipsum dolor sit amet, consectetur adipiscing elit.',
-  'Sed do eiusmod tempor incididunt ut labore et dolore.',
-  'Ut enim ad minim veniam, quis nostrud exercitation.',
-  'Duis aute irure dolor in reprehenderit in voluptate.',
-];
-
 function Inicio() {
   return (
     <main className="inicio page-enter">
@@ -30,7 +24,7 @@ function Inicio() {
             <div className="hero-image-col">
               <div className="hero-image">
                 <img
-                  src={carlos}
+                  src={carlos1}
                   alt="Consultorio médico"
                 />
               </div>
@@ -92,14 +86,10 @@ function Inicio() {
             </AnimateInView>
             <AnimateInView animation="anim-up">
               <div className="urgent-right">
-                <div className="urgent-card">
-                  <h3 className="urgent-card-title">Cuando usar</h3>
-                  <ul className="urgent-list">
-                    {urgentPoints.map((point, index) => (
-                      <li key={index}>{point}</li>
-                    ))}
-                  </ul>
-                </div>
+                  <img className='image-size'
+                  src={carlos2}
+                  alt="Consultorio médico"
+                />
               </div>
             </AnimateInView>
           </div>
