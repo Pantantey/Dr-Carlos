@@ -1,19 +1,12 @@
 :root {
-  --primary: #0d6c73;
-  --primary-light: #40916c;
-  --primary-dark: #0d6c73;
-  --primary-bg: #e8f5e9;
-  --secondary-dark: #b6c1ff;
-  --secondary-bg: #014d5c;
-  --sky-bg: #d3f1f2;
+  --primary: #1c6291;
+  --titles: #0b466d;
+  --secondary-bg: #ecf0fe;
   --text: #3a3a3a;
   --text-light: #6b7280;
   --text-dark: #111827;
   --bg: #ffffff;
-  --bg-light: #f8f9fa;
-  --bg-bg: #0f5966;
   --border: #e0e0e0;
-  --white: #ffffff;
   --shadow: 0 8px 35px rgba(0, 0, 0, 0.15);
   --radius: 18px;
   --radius-sm: 8px;

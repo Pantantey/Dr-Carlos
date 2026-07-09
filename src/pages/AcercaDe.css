@@ -1,6 +1,6 @@
 .about-section {
   padding: 60px 0;
-  background: var(--sky-bg);
+  background: var(--secondary-bg);
   min-height: 70vh;
 }
 
@@ -29,13 +29,13 @@
   background: var(--primary);
   border-radius: var(--radius);
   padding: 40px;
-  color: var(--white);
+  color: var(--bg);
 }
 
 .about-title {
   font-size: 3rem;
   font-weight: 700;
-  color: var(--white);
+  color: var(--bg);
   margin-bottom: 24px;
 }
 
@@ -52,7 +52,7 @@
 
 .hero-badge-about{
   display: inline-block;
-  background: var(--secondary-dark);
+  background: var(--secondary-bg);
   color: var(--text-dark);
   padding: 3px 16px;
   border: 1px solid rgba(255, 255, 255, 0.274);

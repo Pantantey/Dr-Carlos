@@ -14,7 +14,7 @@
 .contact-info {
   background: var(--primary);
   padding: 40px 32px;
-  color: var(--white);
+  color: var(--bg);
   overflow: hidden;
 }
 
@@ -25,7 +25,7 @@
 .contact-info-title {
   font-size: 1.6rem;
   font-weight: 700;
-  color: var(--white);
+  color: var(--bg);
   margin-bottom: 12px;
 }
 
@@ -58,7 +58,7 @@
 .contact-detail-item strong {
   display: block;
   font-size: 0.95rem;
-  color: var(--white);
+  color: var(--bg);
   margin-bottom: 2px;
 }
 
@@ -69,7 +69,7 @@
 
 /* Hours card inside green */
 .hours-card {
-  background: var(--secondary-dark);
+  background: var(--secondary-bg);
   border-radius: var(--radius);
   padding: 24px;
 }
@@ -108,7 +108,7 @@
 
 /* ===== RIGHT COLUMN (WHITE) ===== */
 .contact-form-wrapper {
-  background: var(--white);
+  background: var(--bg);
 }
 
 .contact-form-inner {
@@ -134,7 +134,7 @@
 .form-title {
   font-size: 1.6rem;
   font-weight: 700;
-  color: var(--primary-dark);
+  color: var(--titles);
   margin-bottom: 12px;
 }
 
@@ -200,7 +200,7 @@
 
 .submit-btn {
   background: var(--primary);
-  color: var(--white);
+  color: var(--bg);
   border: none;
   padding: 14px 32px;
   font-size: 1rem;
@@ -213,7 +213,7 @@
 }
 
 .submit-btn:hover {
-  background: var(--primary-light);
+  background: #154a6e;
 }
 
 /* ===== RESPONSIVE ===== */
